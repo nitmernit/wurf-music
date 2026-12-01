@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Wurf
+GenericName=Reproductor de música
+GenericName[en]=Music player
+Comment=Tu música local, con ecualizador
+Comment[en]=Your local music, with an equalizer
+Exec=@EXEC@
+Icon=wurf
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupNotify=true
+StartupWMClass=wurf
+MimeType=audio/mpeg;audio/flac;audio/ogg;audio/x-wav;audio/mp4;

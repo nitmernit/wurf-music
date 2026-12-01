@@ -1,0 +1,4 @@
+#!/bin/bash
+# Ejecuta Wurf sin instalar nada (necesita GTK 3, GStreamer y ffmpeg).
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec /usr/bin/python3 "$DIR/wurf.py" "$@"

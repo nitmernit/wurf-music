@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.iml
+.idea/
+
+# Firma y secretos: NUNCA subir esto
+*.jks
+*.keystore
+keystore.properties
+.wurf-signing/
+.env
+
+# Artefactos de compilación
+*.apk
+*.aab
+
+# Sistema
+.DS_Store
+Thumbs.db

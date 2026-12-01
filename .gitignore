@@ -1,0 +1,34 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+*.iml
+.idea/
+
+# Firma y secretos
+*.jks
+*.keystore
+keystore.properties
+.wurf-signing/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Artefactos
+*.apk
+*.aab
+*.tar.gz
+
+# Sistema
+.DS_Store
+Thumbs.db

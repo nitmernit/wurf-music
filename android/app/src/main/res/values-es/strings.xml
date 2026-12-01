@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wurf</string>
+    <string name="app_tagline">Tu música, en tu dispositivo</string>
+
+    <!-- Navigation -->
+    <string name="tab_home">Inicio</string>
+    <string name="tab_search">Buscar</string>
+    <string name="tab_library">Biblioteca</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Buenos días</string>
+    <string name="greeting_afternoon">Buenas tardes</string>
+    <string name="greeting_evening">Buenas noches</string>
+    <string name="greeting_night">Buenas noches</string>
+
+    <!-- Home -->
+    <string name="home_continue">Continuar escuchando</string>
+    <string name="home_recent">Reproducido recientemente</string>
+    <string name="home_favorites">Tus favoritas</string>
+    <string name="home_library">Tu biblioteca</string>
+    <string name="home_mixes">Hecho para ti</string>
+    <string name="see_all">Ver todo</string>
+    <string name="home_add_title">Añade tu música</string>
+    <string name="home_add_sub">Canciones, álbumes y carpetas de este dispositivo</string>
+    <string name="add_files">Elegir archivos</string>
+    <string name="add_folder">Elegir carpeta</string>
+    <string name="home_empty_title">Tu biblioteca está vacía</string>
+    <string name="home_empty_sub">Elige canciones o una carpeta y empieza a escuchar. Nada sale de tu teléfono.</string>
+
+    <!-- Library -->
+    <string name="library_title">Tu biblioteca</string>
+    <string name="library_songs">Canciones</string>
+    <string name="library_albums">Álbumes</string>
+    <string name="library_artists">Artistas</string>
+    <string name="library_favorites">Favoritas</string>
+    <string name="library_folders">Carpetas</string>
+    <string name="library_imported">Archivos importados</string>
+    <string name="library_sort">Ordenar</string>
+    <string name="sort_title">Título</string>
+    <string name="sort_artist">Artista</string>
+    <string name="sort_album">Álbum</string>
+    <string name="sort_duration">Duración</string>
+    <string name="sort_added">Añadido recientemente</string>
+    <string name="sort_folder">Carpeta</string>
+    <string name="library_empty_title">Todavía no hay nada aquí</string>
+    <string name="library_empty_sub">Añade canciones de tu dispositivo o permite el acceso para listar la música que ya tienes.</string>
+    <string name="library_empty_favorites">Toca el corazón de una canción para guardarla aquí.</string>
+    <string name="songs_count">%1$d canciones</string>
+    <string name="unknown_artist">Artista desconocido</string>
+    <string name="unknown_album">Álbum desconocido</string>
+
+    <!-- Search -->
+    <string name="search_hint">Busca canciones, álbumes, artistas</string>
+    <string name="search_title">Busca en tu música</string>
+    <string name="search_sub">Todo lo que añadas se queda en este dispositivo.</string>
+    <string name="search_no_results">Sin resultados para «%1$s»</string>
+    <string name="search_mixes">Mezclas</string>
+    <string name="mix_all">Aleatorio de la biblioteca</string>
+    <string name="mix_all_sub">Todas las canciones, en orden aleatorio</string>
+    <string name="mix_favorites">Mezcla de favoritas</string>
+    <string name="mix_favorites_sub">Solo las canciones que te gustan</string>
+    <string name="mix_random">Sorpréndeme</string>
+    <string name="mix_random_sub">20 canciones al azar</string>
+
+    <!-- Player -->
+    <string name="player_playing_from">Reproduciendo desde %1$s</string>
+    <string name="player_queue">A continuación</string>
+    <string name="player_queue_empty">No hay nada en la cola</string>
+    <string name="player_sleep_timer">Temporizador</string>
+    <string name="player_speed">Velocidad</string>
+    <string name="player_sleep_off">Desactivado</string>
+    <string name="player_sleep_minutes">%1$d min</string>
+    <string name="player_sleep_set">La reproducción se detendrá en %1$d minutos</string>
+    <string name="player_sleep_cancelled">Temporizador desactivado</string>
+    <string name="player_now_playing">Reproduciendo ahora</string>
+    <string name="player_no_track">Nada en reproducción</string>
+    <string name="player_speed_value">%1$s×</string>
+    <string name="player_restart">Reiniciar</string>
+
+    <!-- Actions -->
+    <string name="action_play">Reproducir</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_next">Siguiente</string>
+    <string name="action_previous">Anterior</string>
+    <string name="action_shuffle">Aleatorio</string>
+    <string name="action_repeat">Repetir</string>
+    <string name="action_repeat_one">Repetir una</string>
+    <string name="action_repeat_off">No repetir</string>
+    <string name="action_favorite">Añadir a favoritas</string>
+    <string name="action_unfavorite">Quitar de favoritas</string>
+    <string name="action_more">Más opciones</string>
+    <string name="action_play_next">Reproducir siguiente</string>
+    <string name="action_add_queue">Añadir a la cola</string>
+    <string name="action_remove_library">Quitar de la biblioteca</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_done">Listo</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_fullscreen">Pantalla completa</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_grant">Permitir</string>
+    <string name="action_allow">Permitir acceso</string>
+    <string name="action_not_now">Ahora no</string>
+    <string name="action_remove">Quitar</string>
+    <string name="action_expand">Abrir reproductor</string>
+    <string name="action_collapse">Cerrar reproductor</string>
+    <string name="action_add">Añadir</string>
+    <string name="action_play_all">Reproducir todo</string>
+
+    <!-- Toasts and messages -->
+    <string name="toast_imported">%1$d canciones añadidas</string>
+    <string name="toast_imported_partial">%1$d canciones añadidas, %2$d no se pudieron leer</string>
+    <string name="toast_none">No se encontraron archivos de audio compatibles</string>
+    <string name="toast_already">Ya está en tu biblioteca</string>
+    <string name="toast_removed">Eliminada de tu biblioteca</string>
+    <string name="toast_permission_needed">Permite el acceso a la música para listar el audio del dispositivo</string>
+    <string name="toast_play_error">No se pudo reproducir este archivo</string>
+    <string name="toast_scanning">Buscando tu música…</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_language_title">Elige tu idioma</string>
+    <string name="onboarding_language_sub">Puedes cambiarlo más tarde en Ajustes.</string>
+    <string name="onboarding_title">Toda tu música. Sin anuncios. Sin cuentas.</string>
+    <string name="onboarding_sub">Wurf reproduce las canciones guardadas en tu teléfono, con reproducción en segundo plano, controles en la pantalla de bloqueo y un ecualizador completo.</string>
+    <string name="onboarding_add">Añadir música ahora</string>
+    <string name="onboarding_skip">Quizá más tarde</string>
+    <string name="onboarding_start">Empezar a escuchar</string>
+    <string name="onboarding_permission_title">Permitir acceso a la música (opcional)</string>
+    <string name="onboarding_permission_sub">Android pide permiso para que Wurf pueda listar tu audio. Puedes omitirlo y elegir canciones manualmente: la app funciona igual.</string>
+    <string name="onboarding_feature_background">Sigue sonando con la pantalla apagada</string>
+    <string name="onboarding_feature_eq">Ecualizador, graves y audio espacial</string>
+    <string name="onboarding_feature_files">Elige cualquier canción o carpeta</string>
+    <string name="onboarding_feature_offline">Sin anuncios, sin cuentas, nada se sube</string>
+
+    <!-- Permission banner -->
+    <string name="perm_banner_title">Deja que Wurf lea tu música</string>
+    <string name="perm_banner_sub">Concede acceso para listar el audio de este dispositivo o elige canciones y carpetas tú mismo.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme">Tema</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_system">Sistema</string>
+    <string name="settings_language">Idioma</string>
+    <string name="language_es">Español</string>
+    <string name="language_en">English</string>
+    <string name="settings_audio">Audio</string>
+    <string name="settings_equalizer">Ecualizador</string>
+    <string name="settings_equalizer_sub">Bandas, presets, graves y audio espacial</string>
+    <string name="settings_playback">Reproducción</string>
+    <string name="settings_speed">Velocidad de reproducción</string>
+    <string name="settings_skip_silence">Saltar silencios</string>
+    <string name="settings_skip_silence_sub">Omite automáticamente las partes silenciosas</string>
+    <string name="settings_library">Biblioteca</string>
+    <string name="settings_notifications">Notificaciones</string>
+    <string name="settings_permission">Acceso a la música</string>
+    <string name="permission_granted">Concedido</string>
+    <string name="permission_denied">No concedido</string>
+    <string name="settings_permission_sub">Se usa solo para leer la música que elijas.</string>
+    <string name="settings_add_files">Añadir canciones</string>
+    <string name="settings_add_files_sub">Elige archivos sueltos del dispositivo</string>
+    <string name="settings_add_folder">Añadir una carpeta</string>
+    <string name="settings_add_folder_sub">Importa todas las canciones de una carpeta</string>
+    <string name="settings_rescan">Volver a buscar</string>
+    <string name="settings_rescan_sub">Busca canciones nuevas en este dispositivo</string>
+    <string name="settings_remove_imported">Quitar canciones importadas</string>
+    <string name="settings_remove_imported_sub">Canciones que elegiste manualmente (%1$d)</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_credits">Créditos</string>
+    <string name="settings_creator">Creador</string>
+    <string name="settings_marketing">Marketing</string>
+    <string name="settings_version">Versión</string>
+    <string name="settings_privacy">Privacidad</string>
+    <string name="settings_privacy_sub">Wurf nunca sube tu música. Todo se queda en tu dispositivo.</string>
+    <string name="settings_storage">Este dispositivo</string>
+    <string name="settings_backup">Copia de seguridad</string>
+    <string name="backup_export">Exportar datos</string>
+    <string name="backup_export_sub">Listas, favoritas y ajustes; no copia la música</string>
+    <string name="backup_import">Importar datos</string>
+    <string name="backup_import_sub">Restaurar desde un archivo de Wurf</string>
+    <string name="backup_exported">Copia guardada</string>
+    <string name="backup_export_failed">No se pudo guardar la copia</string>
+    <string name="backup_imported">Restaurado: %1$d listas, %2$d favoritas</string>
+    <string name="backup_import_failed">Ese archivo no es una copia válida de Wurf</string>
+    <string name="widget_name">Reproductor Wurf</string>
+    <string name="widget_description">Controles de reproducción de Wurf</string>
+    <string name="widget_idle_title">Wurf</string>
+    <string name="widget_idle_subtitle">Abre Wurf para reproducir</string>
+    <string name="widget_play">Reproducir</string>
+    <string name="widget_pause">Pausar</string>
+    <string name="widget_next">Siguiente</string>
+    <string name="widget_previous">Anterior</string>
+    <string name="settings_tracks_total">%1$d canciones en tu biblioteca</string>
+    <string name="settings_saf_total">%1$d añadidas manualmente</string>
+    <string name="delete_imported_title">¿Quitar las canciones importadas?</string>
+    <string name="delete_imported_msg">Desaparecerán de Wurf, pero tus archivos seguirán en el dispositivo.</string>
+    <string name="notif_title">Las notificaciones están desactivadas</string>
+    <string name="notif_sub">Permite las notificaciones para controlar la reproducción desde la pantalla de bloqueo.</string>
+
+    <!-- Equalizer -->
+    <string name="eq_title">Ecualizador</string>
+    <string name="eq_enable">Activar ecualizador</string>
+    <string name="eq_enable_sub">Se aplica a la sesión de reproducción actual</string>
+    <string name="eq_presets">Presets</string>
+    <string name="eq_flat">Plano</string>
+    <string name="eq_rock">Rock</string>
+    <string name="eq_pop">Pop</string>
+    <string name="eq_jazz">Jazz</string>
+    <string name="eq_classical">Clásica</string>
+    <string name="eq_electronic">Electrónica</string>
+    <string name="eq_vocal">Vocal</string>
+    <string name="eq_custom">Personalizado</string>
+    <string name="eq_bass_boost">Realce de graves</string>
+    <string name="eq_virtualizer">Audio espacial</string>
+    <string name="eq_loudness">Realce de volumen</string>
+    <string name="eq_reset">Restablecer</string>
+    <string name="eq_unavailable">Este dispositivo no admite efectos de audio.</string>
+    <string name="eq_start_playback">Reproduce una canción para escuchar los cambios.</string>
+    <string name="eq_device">Dispositivo: %1$d bandas</string>
+
+    <!-- Misc -->
+    <string name="cd_artwork">Portada del álbum</string>
+    <string name="cd_icon">Icono</string>
+    <string name="unknown_time">--:--</string>
+    <string name="accent_color">Color de acento</string>
+    <string name="settings_wallpaper">Fondo de pantalla</string>
+    <string name="settings_wallpaper_title">Imagen de fondo</string>
+    <string name="settings_wallpaper_sub">Desde tu galería</string>
+    <string name="settings_wallpaper_none">Sin imagen</string>
+    <string name="action_choose">Elegir</string>
+    <string name="action_change">Cambiar</string>
+    <string name="wallpaper_dim">Oscurecer</string>
+    <string name="tab_playlists">Listas</string>
+    <string name="playlists_title">Listas</string>
+    <string name="playlist_new">Nueva lista</string>
+    <string name="playlist_name">Nombre</string>
+    <string name="playlist_create">Crear</string>
+    <string name="playlist_empty">Aún no hay listas</string>
+    <string name="playlist_empty_detail">Añade canciones a esta lista</string>
+    <string name="playlist_add_songs">Añadir canciones</string>
+    <string name="playlist_already_added">Ya está en la lista</string>
+    <string name="playlist_add_count">Añadir (%1$d)</string>
+    <string name="playlist_play_shuffled">Aleatorio sin repetir</string>
+    <string name="playlist_remove_song">Quitar de la lista</string>
+    <string name="playlist_delete">Borrar lista</string>
+    <string name="playlist_delete_confirm">¿Borrar esta lista? Los archivos de música no se borran.</string>
+    <string name="playlist_rename">Renombrar</string>
+    <string name="playlist_play_all">Reproducir todo</string>
+</resources>
