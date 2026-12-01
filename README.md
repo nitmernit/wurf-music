@@ -60,6 +60,8 @@ Funciones actuales:
 
 ## Linux
 
+> **Aviso:** la versión Linux está basada en una versión anterior de Wurf y no está a la par de la versión Android. Puede no tener las mismas funciones ni las últimas correcciones.
+
 Requiere Python 3, PyGObject/GTK3, GStreamer 1.0, `gstreamer1.0-gtk3` y `dbus`.
 En Linux Mint o Ubuntu:
 

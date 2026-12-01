@@ -1,5 +1,7 @@
 # Wurf para Linux Mint
 
+> **Nota:** esta versión de Linux está basada en una versión anterior de Wurf y no está a la par de Android. Puede faltar alguna función o corrección.
+
 Reproductor de música y vídeo local con la misma estética que la versión Android:
 biblioteca propia, portadas, listas de reproducción, reproducción en segundo
 plano (la ventana se puede minimizar), ecualizador de 10 bandas, cola, aleatorio,
