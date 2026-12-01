@@ -105,6 +105,8 @@
     <string name="action_remove">Quitar</string>
     <string name="action_expand">Abrir reproductor</string>
     <string name="action_collapse">Cerrar reproductor</string>
+    <string name="player_change_cover">Cambiar portada</string>
+    <string name="cover_updated">Portada actualizada</string>
     <string name="action_add">Añadir</string>
     <string name="action_play_all">Reproducir todo</string>
 

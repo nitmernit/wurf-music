@@ -33,7 +33,8 @@ data class Track(
     val displayAlbum: String
         get() = album.takeUnless { it.isBlank() || it == "<unknown>" } ?: ""
 
-    fun toMediaItem(): MediaItem {
+    fun toMediaItem(artworkOverride: String? = null): MediaItem {
+        val cover = artworkOverride ?: artworkUri
         val metadata = MediaMetadata.Builder()
             .setTitle(title)
             .setArtist(displayArtist)
@@ -57,7 +58,7 @@ data class Track(
             .apply { mime?.takeIf { it.isNotBlank() }?.let { setMimeType(it) } }
             .setMediaMetadata(
                 metadata.buildUpon()
-                    .apply { artworkUri?.let { setArtworkUri(Uri.parse(it)) } }
+                    .apply { cover?.let { setArtworkUri(Uri.parse(it)) } }
                     .build()
             )
         return builder.build()

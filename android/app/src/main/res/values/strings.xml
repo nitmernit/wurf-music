@@ -105,6 +105,8 @@
     <string name="action_remove">Remove</string>
     <string name="action_expand">Open player</string>
     <string name="action_collapse">Close player</string>
+    <string name="player_change_cover">Change cover</string>
+    <string name="cover_updated">Cover updated</string>
     <string name="action_add">Add</string>
     <string name="action_play_all">Play all</string>
 

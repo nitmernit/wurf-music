@@ -1,6 +1,10 @@
 package com.gerardo.wurf.ui.screens
 
+import android.widget.Toast
 import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -28,6 +32,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Bedtime
+import androidx.compose.material.icons.rounded.AddPhotoAlternate
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.Fullscreen
@@ -53,9 +58,11 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -65,6 +72,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -75,12 +83,16 @@ import androidx.media3.common.Player
 import androidx.media3.ui.AspectRatioFrameLayout
 import androidx.media3.ui.PlayerView
 import com.gerardo.wurf.R
+import com.gerardo.wurf.data.CoverStore
 import com.gerardo.wurf.data.QueueEntry
 import com.gerardo.wurf.data.asDuration
 import com.gerardo.wurf.playback.PlayerUiState
 import com.gerardo.wurf.ui.components.TrackArtwork
 import com.gerardo.wurf.ui.components.artworkBrush
 import com.gerardo.wurf.ui.components.rememberArtwork
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -103,6 +115,23 @@ fun PlayerScreen(
 ) {
     val current = state.current ?: return
     val isVideo = current.hasVideo || current.mime?.startsWith("video/") == true
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val coverVersion by CoverStore.version.collectAsState()
+    val resolvedArtwork = remember(current.id, current.artworkUri, coverVersion) {
+        CoverStore.coverFor(context, current.id) ?: current.artworkUri
+    }
+    val pickCover = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri ->
+        if (uri != null) {
+            val trackId = current.id
+            scope.launch {
+                val saved = withContext(Dispatchers.IO) { CoverStore.save(context, trackId, uri) }
+                if (saved != null) {
+                    Toast.makeText(context, R.string.cover_updated, Toast.LENGTH_SHORT).show()
+                }
+            }
+        }
+    }
     var showQueue by remember { mutableStateOf(false) }
     var showSpeed by remember { mutableStateOf(false) }
     var showSleep by remember { mutableStateOf(false) }
@@ -142,7 +171,7 @@ fun PlayerScreen(
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
     ) {
-        val backgroundArt = rememberArtwork(current.artworkUri)
+        val backgroundArt = rememberArtwork(resolvedArtwork)
         if (backgroundArt != null) {
             Image(
                 bitmap = backgroundArt,
@@ -242,14 +271,35 @@ fun PlayerScreen(
                             .clip(RoundedCornerShape(18.dp))
                     )
                 } else {
-                    TrackArtwork(
-                        artworkUri = current.artworkUri,
-                        seed = current.id,
+                    Box(
                         modifier = Modifier
                             .size(side)
-                            .clip(RoundedCornerShape(24.dp)),
-                        corner = 24.dp
-                    )
+                            .clip(RoundedCornerShape(24.dp))
+                    ) {
+                        TrackArtwork(
+                            artworkUri = current.artworkUri,
+                            seed = current.id,
+                            modifier = Modifier.fillMaxSize(),
+                            corner = 24.dp
+                        )
+                        IconButton(
+                            onClick = {
+                                pickCover.launch(
+                                    PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+                                )
+                            },
+                            modifier = Modifier
+                                .align(Alignment.BottomEnd)
+                                .padding(10.dp)
+                                .background(Color.Black.copy(alpha = 0.45f), CircleShape)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.AddPhotoAlternate,
+                                contentDescription = stringResource(R.string.player_change_cover),
+                                tint = Color.White
+                            )
+                        }
+                    }
                 }
             }
 

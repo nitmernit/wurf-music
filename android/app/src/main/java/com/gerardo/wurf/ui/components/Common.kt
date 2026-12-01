@@ -41,6 +41,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -51,12 +52,14 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.gerardo.wurf.R
+import com.gerardo.wurf.data.CoverStore
 import com.gerardo.wurf.data.Track
 import com.gerardo.wurf.playback.PlayerUiState
 
@@ -102,7 +105,12 @@ fun TrackArtwork(
     corner: Dp = 8.dp
 ) {
     val shape = if (corner >= 100.dp) CircleShape else RoundedCornerShape(corner)
-    val image = rememberArtwork(artworkUri)
+    val context = LocalContext.current
+    val coverVersion by CoverStore.version.collectAsState()
+    val resolvedArtwork = remember(artworkUri, seed, coverVersion) {
+        CoverStore.coverFor(context, seed) ?: artworkUri
+    }
+    val image = rememberArtwork(resolvedArtwork)
     Box(
         modifier = modifier
             .clip(shape)

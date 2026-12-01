@@ -14,6 +14,7 @@ import androidx.media3.session.MediaController
 import androidx.media3.session.SessionCommand
 import androidx.media3.session.SessionToken
 import com.gerardo.wurf.R
+import com.gerardo.wurf.data.CoverStore
 import com.gerardo.wurf.data.QueueEntry
 import com.gerardo.wurf.data.SettingsRepo
 import com.gerardo.wurf.data.Track
@@ -153,7 +154,7 @@ class PlayerViewModel(app: Application) : AndroidViewModel(app) {
         if (c == null) {
             pendingPlay = { connected ->
                 connected.setMediaItems(
-                    tracks.map { it.toMediaItem() },
+                    tracks.map { it.toMediaItem(CoverStore.coverFor(appContext, it.id)) },
                     index,
                     startPositionMs
                 )
@@ -164,7 +165,7 @@ class PlayerViewModel(app: Application) : AndroidViewModel(app) {
             return
         }
         c.setMediaItems(
-            tracks.map { it.toMediaItem() },
+            tracks.map { it.toMediaItem(CoverStore.coverFor(appContext, it.id)) },
             index,
             startPositionMs
         )
@@ -310,13 +311,13 @@ class PlayerViewModel(app: Application) : AndroidViewModel(app) {
     fun playNext(track: Track) {
         val c = controller ?: return
         val index = (c.currentMediaItemIndex + 1).coerceIn(0, c.mediaItemCount)
-        c.addMediaItem(index, track.toMediaItem())
+        c.addMediaItem(index, track.toMediaItem(CoverStore.coverFor(appContext, track.id)))
         cachedQueueCount = -1
         sync()
     }
 
     fun addToQueue(track: Track) {
-        controller?.addMediaItem(track.toMediaItem())
+        controller?.addMediaItem(track.toMediaItem(CoverStore.coverFor(appContext, track.id)))
         cachedQueueCount = -1
         sync()
     }
