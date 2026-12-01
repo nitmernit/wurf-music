@@ -604,8 +604,6 @@ h1 em { display: inline-block; }
 .download-actions .button-dark:hover { background: #1b231d; color: #ffffff; }
 .download-actions .button-outline { color: var(--accent-ink); border-color: color-mix(in srgb, var(--accent-ink) 35%, transparent); }
 .download-actions .button-outline:hover { border-color: var(--accent-ink); background: color-mix(in srgb, var(--accent-ink) 8%, transparent); }
-.mediafire-link { display: inline-block; margin-top: 1rem; color: var(--accent-ink); font-size: .8rem; font-weight: 600; text-underline-offset: 4px; }
-.mediafire-link[hidden] { display: none; }
 .sha { margin: 1.5rem 0 0; color: color-mix(in srgb, var(--accent-ink) 58%, transparent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .62rem; line-height: 1.5; overflow-wrap: anywhere; }
 .download-small { max-width: 480px; margin: .6rem 0 0; color: color-mix(in srgb, var(--accent-ink) 57%, transparent); font-size: .72rem; line-height: 1.5; }
 

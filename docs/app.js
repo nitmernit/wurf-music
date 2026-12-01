@@ -28,14 +28,6 @@
   });
 
   if (mark) mark.addEventListener('error', () => { mark.style.display = 'none'; });
-
-  // Enlace opcional de MediaFire. Pega la URL cuando la tengas.
-  const MEDIAFIRE_URL = '';
-  const mediafire = document.querySelector('#mediafire-link');
-  if (mediafire && MEDIAFIRE_URL) {
-    mediafire.href = MEDIAFIRE_URL;
-    mediafire.hidden = false;
-  }
 })();
 
 /* Reveal only if the browser supports IntersectionObserver. */
