@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nitmernit.github.io/wurf-music/sitemap.xml
