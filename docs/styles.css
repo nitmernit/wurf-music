@@ -603,8 +603,34 @@ h1 em { display: inline-block; }
 .download-actions .button-dark:hover { background: #1b231d; color: #ffffff; }
 .download-actions .button-outline { color: var(--accent-ink); border-color: color-mix(in srgb, var(--accent-ink) 35%, transparent); }
 .download-actions .button-outline:hover { border-color: var(--accent-ink); background: color-mix(in srgb, var(--accent-ink) 8%, transparent); }
+.direct-download { display: inline-block; margin-top: 1rem; color: var(--accent-ink); font-size: .78rem; font-weight: 500; text-underline-offset: 4px; opacity: .8; }
+.direct-download:hover { opacity: 1; }
 .sha { margin: 1.5rem 0 0; color: color-mix(in srgb, var(--accent-ink) 58%, transparent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .62rem; line-height: 1.5; overflow-wrap: anywhere; }
 .download-small { max-width: 480px; margin: .6rem 0 0; color: color-mix(in srgb, var(--accent-ink) 57%, transparent); font-size: .72rem; line-height: 1.5; }
+
+.mascot-card {
+  width: 235px;
+  max-width: 100%;
+  margin: 0 0 1.8rem;
+  overflow: hidden;
+  background: #f3eee1;
+  color: #11140f;
+  border: 1px solid rgba(0, 0, 0, .12);
+  border-radius: 16px;
+  box-shadow: 0 18px 34px rgba(0, 0, 0, .18);
+  transform: rotate(2deg);
+}
+.mascot-card img {
+  display: block;
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  object-position: center 14%;
+  mix-blend-mode: multiply;
+}
+.mascot-card figcaption { display: grid; gap: .15rem; padding: .65rem .8rem .7rem; border-top: 1px solid rgba(0, 0, 0, .12); }
+.mascot-card figcaption span:first-child { font-family: var(--font-display); font-size: .66rem; font-weight: 700; letter-spacing: .16em; }
+.mascot-card figcaption span:last-child { color: #687168; font-size: .62rem; }
 
 .download-aside { align-self: end; padding-top: 2rem; border-top: 1px solid color-mix(in srgb, var(--accent-ink) 24%, transparent); }
 .aside-label { margin: 0 0 1.1rem; color: color-mix(in srgb, var(--accent-ink) 60%, transparent); font-family: var(--font-display); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; }
@@ -689,6 +715,8 @@ h1 em { display: inline-block; }
   .download-inner { padding: 1.5rem; border-radius: 20px; }
   .download-actions .button { width: 100%; }
   .download-main h2 { font-size: clamp(3rem, 14vw, 4.6rem); }
+  .mascot-card { width: 200px; }
+  .mascot-card img { height: 250px; }
   .footer-inner { grid-template-columns: 1fr; }
   .footer-links { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: .6rem; }
   .footer-credit, .footer-theme { margin-top: .9rem; }
