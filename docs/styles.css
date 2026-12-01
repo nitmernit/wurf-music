@@ -605,6 +605,11 @@ h1 em { display: inline-block; }
 .download-actions .button-outline:hover { border-color: var(--accent-ink); background: color-mix(in srgb, var(--accent-ink) 8%, transparent); }
 .direct-download { display: inline-block; margin-top: 1rem; color: var(--accent-ink); font-size: .78rem; font-weight: 500; text-underline-offset: 4px; opacity: .8; }
 .direct-download:hover { opacity: 1; }
+.security-check { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .7rem; align-items: start; max-width: 540px; margin-top: 1.25rem; padding-top: .9rem; border-top: 1px solid color-mix(in srgb, var(--accent-ink) 22%, transparent); }
+.security-dot { width: 7px; height: 7px; margin-top: .4rem; background: var(--accent-ink); border-radius: 50%; opacity: .75; }
+.security-check strong { display: block; color: var(--accent-ink); font-family: var(--font-display); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; }
+.security-check p { margin: .15rem 0 0; color: color-mix(in srgb, var(--accent-ink) 68%, transparent); font-size: .72rem; line-height: 1.45; }
+.security-check a { color: var(--accent-ink); font-size: .7rem; font-weight: 600; text-underline-offset: 3px; white-space: nowrap; }
 .sha { margin: 1.5rem 0 0; color: color-mix(in srgb, var(--accent-ink) 58%, transparent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .62rem; line-height: 1.5; overflow-wrap: anywhere; }
 .download-small { max-width: 480px; margin: .6rem 0 0; color: color-mix(in srgb, var(--accent-ink) 57%, transparent); font-size: .72rem; line-height: 1.5; }
 
@@ -637,9 +642,6 @@ h1 em { display: inline-block; }
 .download-aside h3 { color: var(--accent-ink); font-size: 1.7rem; }
 .download-aside p { max-width: 280px; color: color-mix(in srgb, var(--accent-ink) 68%, transparent); font-size: .82rem; line-height: 1.6; }
 .linux-note { max-width: 300px !important; padding-top: .7rem; border-top: 1px solid color-mix(in srgb, var(--accent-ink) 20%, transparent); color: color-mix(in srgb, var(--accent-ink) 78%, transparent) !important; font-size: .72rem !important; line-height: 1.55 !important; }
-.button-linux { display: flex; width: fit-content; min-height: 42px; margin-top: .9rem; padding: .55rem .9rem; background: #08090a; color: #f2f5f2; border-color: transparent; font-size: .78rem; }
-.button-linux:hover { background: #1b231d; color: #ffffff; }
-.button-linux span { color: inherit; opacity: .62; }
 .download-aside .text-link { display: flex; width: fit-content; margin-top: .9rem; }
 .text-link { display: inline-flex; gap: .5rem; margin-top: .3rem; color: var(--accent-ink); font-size: .8rem; font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
